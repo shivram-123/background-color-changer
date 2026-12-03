@@ -143,6 +143,7 @@ Before contributing, please review:
 
 - [Contributing Guidelines](CONTRIBUTING.MD)
 - [Code of Conduct](CODE_OF_CONDUCT.MD)
+- [Pull Request Template].(PULL_REQUEST_TEMPLATE.md)
 
 You can also participate by:
 
@@ -150,7 +151,7 @@ You can also participate by:
 - Suggesting enhancements through the Feature Request issue template.
 - Submitting improvements through Pull Requests.
 
-All contributions must follow the project's documented DCO sign-off requirements.
+All contributions must follow the project's documented CLA and DCO sign-off requirements.
 
 ## 12. License
 
