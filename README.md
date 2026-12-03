@@ -143,7 +143,7 @@ Before contributing, please review:
 
 - [Contributing Guidelines](CONTRIBUTING.MD)
 - [Code of Conduct](CODE_OF_CONDUCT.MD)
-- [Pull Request Template].(PULL_REQUEST_TEMPLATE.md)
+- [Pull Request Template](https://github.com/shivram-123/background-color-changer/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
 
 You can also participate by:
 
